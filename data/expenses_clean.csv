@@ -1,0 +1,523 @@
+txn_id,txn_date,description,category,amount,payment_mode,is_refund
+T0001,2025-01-01,House rent,Rent,12000,Net Banking,0
+T0002,2025-01-01,Metro recharge,Transport,538,Net Banking,0
+T0003,2025-01-02,Amazon,Shopping,972,UPI,0
+T0004,2025-01-03,BookMyShow,Entertainment,725,Net Banking,0
+T0005,2025-01-06,Swiggy order,Food,176,Card,0
+T0006,2025-01-06,Kirana store,Groceries,284,UPI,0
+T0007,2025-01-06,Broadband bill,Utilities,830,UPI,0
+T0008,2025-01-07,Cafe Coffee Day,Food,526,Net Banking,0
+T0009,2025-01-07,Uber ride,Transport,432,UPI,0
+T0010,2025-01-07,Flipkart,Shopping,360,Cash,0
+T0011,2025-01-09,Kirana store,Groceries,505,Cash,0
+T0012,2025-01-10,Petrol pump,Transport,629,UPI,0
+T0013,2025-01-10,Netflix,Entertainment,434,Card,0
+T0014,2025-01-11,Cafe Coffee Day,Food,429,UPI,0
+T0015,2025-01-11,Cafe Coffee Day,Food,478,UPI,0
+T0016,2025-01-11,BigBasket,Groceries,472,UPI,0
+T0017,2025-01-12,Petrol pump,Transport,679,UPI,0
+T0018,2025-01-12,UPI transfer,Uncategorised,99,Cash,0
+T0019,2025-01-13,Zomato order,Food,142,Card,0
+T0020,2025-01-13,Petrol pump,Transport,543,UPI,0
+T0021,2025-01-14,BigBasket,Groceries,391,Card,0
+T0022,2025-01-14,Broadband bill,Utilities,1121,Cash,0
+T0023,2025-01-15,Uber ride,Transport,688,UPI,0
+T0024,2025-01-17,Cafe Coffee Day,Food,472,Net Banking,0
+T0025,2025-01-17,BigBasket,Groceries,1300,Card,0
+T0026,2025-01-17,UPI transfer,Uncategorised,227,UPI,0
+T0027,2025-01-19,Apollo Pharmacy,Health,711,Net Banking,0
+T0028,2025-01-20,Zomato order,Food,215,UPI,0
+T0029,2025-01-20,Amazon,Shopping,549,Net Banking,0
+T0030,2025-01-23,Swiggy order,Food,148,Net Banking,0
+T0031,2025-01-24,Zomato order,Food,351,Net Banking,0
+T0032,2025-01-24,Swiggy order,Food,121,UPI,0
+T0033,2025-01-24,Kirana store,Groceries,448,Net Banking,0
+T0034,2025-01-24,Metro recharge,Transport,634,UPI,0
+T0035,2025-01-25,Cafe Coffee Day,Food,556,Card,0
+T0036,2025-01-26,Cafe Coffee Day,Food,590,Cash,0
+T0037,2025-01-28,Zomato order,Food,241,Net Banking,0
+T0038,2025-01-28,Metro recharge,Transport,698,Cash,0
+T0039,2025-01-29,Swiggy order,Food,586,Card,0
+T0040,2025-01-31,Uber ride,Transport,617,UPI,0
+T0041,2025-01-31,Broadband bill,Utilities,1667,Cash,0
+T0042,2025-01-31,Netflix,Entertainment,453,UPI,0
+T0043,2025-01-31,DMart,Groceries,366,Card,0
+T0044,2025-02-01,House rent,Rent,12000,UPI,0
+T0045,2025-02-01,Cafe Coffee Day,Food,290,UPI,0
+T0046,2025-02-01,Metro recharge,Transport,122,UPI,0
+T0047,2025-02-01,Metro recharge,Transport,526,Cash,0
+T0048,2025-02-03,Swiggy order,Food,423,Cash,0
+T0049,2025-02-03,Swiggy order,Food,360,Net Banking,0
+T0050,2025-02-07,Swiggy order,Food,422,Net Banking,0
+T0051,2025-02-07,Swiggy order,Food,212,UPI,0
+T0052,2025-02-07,Uber ride,Transport,572,Net Banking,0
+T0053,2025-02-08,Zomato order,Food,493,Net Banking,0
+T0054,2025-02-08,Swiggy order,Food,163,UPI,0
+T0055,2025-02-08,BigBasket,Groceries,445,UPI,0
+T0056,2025-02-08,Uber ride,Transport,630,Card,0
+T0057,2025-02-10,Spotify,Entertainment,379,UPI,0
+T0058,2025-02-11,Jio recharge,Utilities,488,Card,0
+T0059,2025-02-11,Broadband bill,Utilities,732,Cash,0
+T0060,2025-02-11,Apollo Pharmacy,Health,822,Card,0
+T0061,2025-02-12,Metro recharge,Transport,409,UPI,0
+T0062,2025-02-13,DMart,Groceries,417,Cash,0
+T0063,2025-02-15,Myntra,Shopping,1876,Card,0
+T0064,2025-02-16,Petrol pump,Transport,508,Net Banking,0
+T0065,2025-02-16,Amazon refund,Shopping,-476,Card,1
+T0066,2025-02-17,Metro recharge,Transport,357,Net Banking,0
+T0067,2025-02-18,Swiggy order,Food,134,Net Banking,0
+T0068,2025-02-18,Zomato order,Food,395,UPI,0
+T0069,2025-02-20,Broadband bill,Utilities,1088,Card,0
+T0070,2025-02-21,Cafe Coffee Day,Food,273,UPI,0
+T0071,2025-02-21,BigBasket,Groceries,248,Net Banking,0
+T0072,2025-02-21,Kirana store,Groceries,1499,UPI,0
+T0073,2025-02-21,Misc payment,Uncategorised,448,Card,0
+T0074,2025-02-22,Cafe Coffee Day,Food,244,Net Banking,0
+T0075,2025-02-22,Zomato order,Food,155,UPI,0
+T0076,2025-02-22,BigBasket,Groceries,465,Card,0
+T0077,2025-02-22,Metro recharge,Transport,139,Card,0
+T0078,2025-02-22,Amazon,Shopping,651,Cash,0
+T0079,2025-02-22,Spotify,Entertainment,382,Cash,0
+T0080,2025-02-23,Zomato order,Food,370,UPI,0
+T0081,2025-02-23,Myntra,Shopping,610,UPI,0
+T0082,2025-02-23,UPI transfer,Uncategorised,571,Net Banking,0
+T0083,2025-02-24,Swiggy order,Food,172,UPI,0
+T0084,2025-02-25,Spotify,Entertainment,624,UPI,0
+T0085,2025-02-26,DMart,Groceries,1119,Card,0
+T0086,2025-02-28,Metro recharge,Transport,325,UPI,0
+T0087,2025-02-28,DMart,Groceries,720,Cash,0
+T0088,2025-03-01,House rent,Rent,12000,Cash,0
+T0089,2025-03-01,Cafe Coffee Day,Food,599,Cash,0
+T0090,2025-03-02,Kirana store,Groceries,1390,Card,0
+T0091,2025-03-02,Apollo Pharmacy,Health,791,Cash,0
+T0092,2025-03-05,Cafe Coffee Day,Food,500,UPI,0
+T0093,2025-03-05,Myntra,Shopping,664,UPI,0
+T0094,2025-03-06,Uber ride,Transport,304,Net Banking,0
+T0095,2025-03-07,Cafe Coffee Day,Food,471,Net Banking,0
+T0096,2025-03-07,Petrol pump,Transport,641,Net Banking,0
+T0097,2025-03-07,Amazon,Shopping,2096,Cash,0
+T0098,2025-03-08,Electricity bill,Utilities,1602,Net Banking,0
+T0099,2025-03-08,Spotify,Entertainment,736,Net Banking,0
+T0100,2025-03-09,Zomato order,Food,506,Net Banking,0
+T0101,2025-03-10,DMart,Groceries,1031,Card,0
+T0102,2025-03-10,Uber ride,Transport,115,Card,0
+T0103,2025-03-11,Swiggy order,Food,188,Net Banking,0
+T0104,2025-03-11,Broadband bill,Utilities,1432,UPI,0
+T0105,2025-03-12,Myntra,Shopping,609,UPI,0
+T0106,2025-03-12,Spotify,Entertainment,507,Net Banking,0
+T0107,2025-03-15,Metro recharge,Transport,142,Cash,0
+T0108,2025-03-15,Petrol pump,Transport,417,Cash,0
+T0109,2025-03-15,Misc payment,Uncategorised,344,Net Banking,0
+T0110,2025-03-16,Cafe Coffee Day,Food,211,Cash,0
+T0111,2025-03-16,Zomato order,Food,533,Net Banking,0
+T0112,2025-03-17,BigBasket,Groceries,224,Cash,0
+T0113,2025-03-17,Metro recharge,Transport,455,UPI,0
+T0114,2025-03-18,Zomato order,Food,133,Card,0
+T0115,2025-03-18,Cafe Coffee Day,Food,352,Card,0
+T0116,2025-03-18,Swiggy order,Food,420,UPI,0
+T0117,2025-03-19,Swiggy order,Food,470,UPI,0
+T0118,2025-03-22,BigBasket,Groceries,554,UPI,0
+T0119,2025-03-22,DMart,Groceries,465,Cash,0
+T0120,2025-03-23,BookMyShow,Entertainment,330,UPI,0
+T0121,2025-03-24,Uber ride,Transport,196,Net Banking,0
+T0122,2025-03-26,Misc payment,Uncategorised,815,UPI,0
+T0123,2025-03-28,Petrol pump,Transport,488,UPI,0
+T0124,2025-03-29,Zomato order,Food,492,Card,0
+T0125,2025-03-29,DMart,Groceries,706,Net Banking,0
+T0126,2025-03-30,Zomato order,Food,529,Card,0
+T0127,2025-03-30,Swiggy order,Food,193,Net Banking,0
+T0128,2025-03-30,Jio recharge,Utilities,1607,Cash,0
+T0129,2025-03-31,Metro recharge,Transport,526,Net Banking,0
+T0130,2025-03-31,DMart,Groceries,258,Cash,0
+T0131,2025-04-01,House rent,Rent,12000,Card,0
+T0132,2025-04-01,Misc payment,Uncategorised,627,Net Banking,0
+T0133,2025-04-02,Cafe Coffee Day,Food,483,Net Banking,0
+T0134,2025-04-03,Cafe Coffee Day,Food,486,Cash,0
+T0135,2025-04-03,DMart,Groceries,1291,Card,0
+T0136,2025-04-03,Uber ride,Transport,394,UPI,0
+T0137,2025-04-04,Kirana store,Groceries,783,Net Banking,0
+T0138,2025-04-04,Spotify,Entertainment,780,Net Banking,0
+T0139,2025-04-05,Cafe Coffee Day,Food,213,Card,0
+T0140,2025-04-06,Cafe Coffee Day,Food,269,UPI,0
+T0141,2025-04-06,Electricity bill,Utilities,497,UPI,0
+T0142,2025-04-08,Electricity bill,Utilities,1680,Card,0
+T0143,2025-04-08,Clinic visit,Health,633,Cash,0
+T0144,2025-04-09,Amazon,Shopping,1053,UPI,0
+T0145,2025-04-10,Zomato order,Food,493,Net Banking,0
+T0146,2025-04-10,Metro recharge,Transport,401,Net Banking,0
+T0147,2025-04-11,Uber ride,Transport,424,Cash,0
+T0148,2025-04-11,Metro recharge,Transport,433,Cash,0
+T0149,2025-04-13,Zomato order,Food,419,Net Banking,0
+T0150,2025-04-13,Spotify,Entertainment,490,Card,0
+T0151,2025-04-14,Zomato order,Food,311,UPI,0
+T0152,2025-04-14,Zomato order,Food,342,UPI,0
+T0153,2025-04-15,Cafe Coffee Day,Food,379,Cash,0
+T0154,2025-04-15,Petrol pump,Transport,314,Card,0
+T0155,2025-04-15,Amazon,Shopping,661,Cash,0
+T0156,2025-04-16,Metro recharge,Transport,557,Card,0
+T0157,2025-04-16,Myntra,Shopping,1971,Cash,0
+T0158,2025-04-17,Swiggy order,Food,122,Card,0
+T0159,2025-04-17,Kirana store,Groceries,1261,Cash,0
+T0160,2025-04-18,UPI transfer,Uncategorised,160,UPI,0
+T0161,2025-04-19,Amazon refund,Shopping,-757,UPI,1
+T0162,2025-04-20,Spotify,Entertainment,616,Net Banking,0
+T0163,2025-04-21,DMart,Groceries,1297,Net Banking,0
+T0164,2025-04-23,Swiggy order,Food,157,Cash,0
+T0165,2025-04-23,Kirana store,Groceries,1367,Cash,0
+T0166,2025-04-25,Kirana store,Groceries,213,Cash,0
+T0167,2025-04-25,Electricity bill,Utilities,1062,Cash,0
+T0168,2025-04-26,Zomato order,Food,493,Card,0
+T0169,2025-04-26,Cafe Coffee Day,Food,280,Net Banking,0
+T0170,2025-04-26,Uber ride,Transport,585,UPI,0
+T0171,2025-04-27,Swiggy order,Food,506,Cash,0
+T0172,2025-04-27,Petrol pump,Transport,687,UPI,0
+T0173,2025-04-30,Uber ride,Transport,361,Cash,0
+T0174,2025-04-30,DMart,Groceries,576,Card,0
+T0175,2025-05-01,House rent,Rent,12000,Net Banking,0
+T0176,2025-05-01,Swiggy order,Food,567,Card,0
+T0177,2025-05-01,Kirana store,Groceries,589,Cash,0
+T0178,2025-05-02,Metro recharge,Transport,245,Net Banking,0
+T0179,2025-05-02,UPI transfer,Uncategorised,845,Cash,0
+T0180,2025-05-03,Zomato order,Food,256,Card,0
+T0181,2025-05-03,BigBasket,Groceries,853,UPI,0
+T0182,2025-05-05,Electricity bill,Utilities,443,Cash,0
+T0183,2025-05-06,Uber ride,Transport,537,UPI,0
+T0184,2025-05-06,Jio recharge,Utilities,1065,Card,0
+T0185,2025-05-07,Swiggy order,Food,460,UPI,0
+T0186,2025-05-07,Uber ride,Transport,678,Net Banking,0
+T0187,2025-05-08,Uber ride,Transport,377,Net Banking,0
+T0188,2025-05-09,Cafe Coffee Day,Food,200,Cash,0
+T0189,2025-05-09,Swiggy order,Food,197,Card,0
+T0190,2025-05-10,Myntra,Shopping,2405,Cash,0
+T0191,2025-05-11,Jio recharge,Utilities,1672,UPI,0
+T0192,2025-05-11,Spotify,Entertainment,218,Net Banking,0
+T0193,2025-05-12,Petrol pump,Transport,247,Cash,0
+T0194,2025-05-12,Netflix,Entertainment,195,UPI,0
+T0195,2025-05-13,Swiggy order,Food,409,Card,0
+T0196,2025-05-14,Amazon,Shopping,1927,Card,0
+T0197,2025-05-15,Kirana store,Groceries,1373,Cash,0
+T0198,2025-05-15,UPI transfer,Uncategorised,77,Cash,0
+T0199,2025-05-16,Cafe Coffee Day,Food,308,UPI,0
+T0200,2025-05-17,Cafe Coffee Day,Food,547,Cash,0
+T0201,2025-05-17,Flipkart,Shopping,1429,Net Banking,0
+T0202,2025-05-18,BigBasket,Groceries,1250,Card,0
+T0203,2025-05-18,Metro recharge,Transport,558,Net Banking,0
+T0204,2025-05-19,Cafe Coffee Day,Food,332,Card,0
+T0205,2025-05-19,Cafe Coffee Day,Food,451,UPI,0
+T0206,2025-05-19,DMart,Groceries,1325,Cash,0
+T0207,2025-05-21,Zomato order,Food,485,Cash,0
+T0208,2025-05-23,Uber ride,Transport,680,Card,0
+T0209,2025-05-23,Petrol pump,Transport,174,Card,0
+T0210,2025-05-24,Swiggy order,Food,218,UPI,0
+T0211,2025-05-24,Clinic visit,Health,1056,Cash,0
+T0212,2025-05-25,Zomato order,Food,491,Net Banking,0
+T0213,2025-05-25,Petrol pump,Transport,159,UPI,0
+T0214,2025-05-26,Swiggy order,Food,212,UPI,0
+T0215,2025-05-26,Kirana store,Groceries,347,Net Banking,0
+T0216,2025-05-27,BookMyShow,Entertainment,768,UPI,0
+T0217,2025-05-31,DMart,Groceries,606,UPI,0
+T0218,2025-06-01,House rent,Rent,12000,Card,0
+T0219,2025-06-01,Metro recharge,Transport,102,UPI,0
+T0220,2025-06-01,Netflix,Entertainment,407,Cash,0
+T0221,2025-06-02,Metro recharge,Transport,493,UPI,0
+T0222,2025-06-03,BigBasket,Groceries,892,Card,0
+T0223,2025-06-03,Jio recharge,Utilities,406,Card,0
+T0224,2025-06-03,Spotify,Entertainment,360,Net Banking,0
+T0225,2025-06-04,Zomato order,Food,592,Cash,0
+T0226,2025-06-04,Uber ride,Transport,623,UPI,0
+T0227,2025-06-04,UPI transfer,Uncategorised,797,Card,0
+T0228,2025-06-05,Petrol pump,Transport,424,UPI,0
+T0229,2025-06-07,Swiggy order,Food,315,Cash,0
+T0230,2025-06-08,Uber ride,Transport,387,UPI,0
+T0231,2025-06-08,Amazon,Shopping,1083,Net Banking,0
+T0232,2025-06-11,Cafe Coffee Day,Food,128,Cash,0
+T0233,2025-06-11,BookMyShow,Entertainment,440,UPI,0
+T0234,2025-06-12,Swiggy order,Food,362,Card,0
+T0235,2025-06-13,Zomato order,Food,403,UPI,0
+T0236,2025-06-13,Swiggy order,Food,285,Net Banking,0
+T0237,2025-06-14,Swiggy order,Food,454,Net Banking,0
+T0238,2025-06-14,Swiggy order,Food,306,Net Banking,0
+T0239,2025-06-14,Zomato order,Food,594,Card,0
+T0240,2025-06-18,Electricity bill,Utilities,404,UPI,0
+T0241,2025-06-18,Clinic visit,Health,295,UPI,0
+T0242,2025-06-19,Zomato order,Food,411,Card,0
+T0243,2025-06-19,DMart,Groceries,572,UPI,0
+T0244,2025-06-19,Myntra,Shopping,2514,UPI,0
+T0245,2025-06-20,Electricity bill,Utilities,1749,Cash,0
+T0246,2025-06-20,UPI transfer,Uncategorised,435,Card,0
+T0247,2025-06-21,Cafe Coffee Day,Food,486,Net Banking,0
+T0248,2025-06-23,Zomato order,Food,152,Cash,0
+T0249,2025-06-24,Metro recharge,Transport,614,Net Banking,0
+T0250,2025-06-24,Amazon refund,Shopping,-404,UPI,1
+T0251,2025-06-25,Petrol pump,Transport,502,Card,0
+T0252,2025-06-25,Metro recharge,Transport,470,Net Banking,0
+T0253,2025-06-28,Uber ride,Transport,492,Card,0
+T0254,2025-06-29,Zomato order,Food,245,Cash,0
+T0255,2025-06-29,Swiggy order,Food,154,Net Banking,0
+T0256,2025-06-29,BigBasket,Groceries,653,Card,0
+T0257,2025-06-29,BigBasket,Groceries,629,Card,0
+T0258,2025-06-30,DMart,Groceries,1374,Cash,0
+T0259,2025-06-30,BigBasket,Groceries,450,Card,0
+T0260,2025-06-30,Myntra,Shopping,1911,Card,0
+T0261,2025-06-30,DMart,Groceries,266,Card,0
+T0262,2025-07-01,House rent,Rent,12000,Cash,0
+T0263,2025-07-01,Kirana store,Groceries,661,Card,0
+T0264,2025-07-02,Swiggy order,Food,270,Cash,0
+T0265,2025-07-03,Swiggy order,Food,421,UPI,0
+T0266,2025-07-03,Zomato order,Food,466,Net Banking,0
+T0267,2025-07-03,Kirana store,Groceries,522,Card,0
+T0268,2025-07-05,Kirana store,Groceries,1041,UPI,0
+T0269,2025-07-05,Metro recharge,Transport,642,UPI,0
+T0270,2025-07-07,Cafe Coffee Day,Food,275,Cash,0
+T0271,2025-07-07,Metro recharge,Transport,135,UPI,0
+T0272,2025-07-07,Uber ride,Transport,294,Cash,0
+T0273,2025-07-08,Metro recharge,Transport,684,Card,0
+T0274,2025-07-09,Zomato order,Food,395,UPI,0
+T0275,2025-07-09,Amazon,Shopping,2677,Card,0
+T0276,2025-07-09,Spotify,Entertainment,619,UPI,0
+T0277,2025-07-10,Uber ride,Transport,417,UPI,0
+T0278,2025-07-12,Misc payment,Uncategorised,737,Card,0
+T0279,2025-07-14,Kirana store,Groceries,1169,Cash,0
+T0280,2025-07-14,Jio recharge,Utilities,1424,Cash,0
+T0281,2025-07-14,Netflix,Entertainment,596,Card,0
+T0282,2025-07-15,Swiggy order,Food,382,Cash,0
+T0283,2025-07-17,Metro recharge,Transport,254,Net Banking,0
+T0284,2025-07-18,Uber ride,Transport,612,UPI,0
+T0285,2025-07-19,Swiggy order,Food,488,UPI,0
+T0286,2025-07-19,Cafe Coffee Day,Food,165,UPI,0
+T0287,2025-07-19,Spotify,Entertainment,512,UPI,0
+T0288,2025-07-20,Swiggy order,Food,383,UPI,0
+T0289,2025-07-20,Myntra,Shopping,896,Net Banking,0
+T0290,2025-07-21,DMart,Groceries,1338,Card,0
+T0291,2025-07-21,Electricity bill,Utilities,1219,Cash,0
+T0292,2025-07-22,Zomato order,Food,273,Card,0
+T0293,2025-07-22,Uber ride,Transport,193,Net Banking,0
+T0294,2025-07-22,UPI transfer,Uncategorised,726,Net Banking,0
+T0295,2025-07-23,Zomato order,Food,497,Cash,0
+T0296,2025-07-23,Petrol pump,Transport,257,UPI,0
+T0297,2025-07-24,Swiggy order,Food,354,Net Banking,0
+T0298,2025-07-24,Jio recharge,Utilities,1420,Card,0
+T0299,2025-07-25,Kirana store,Groceries,1151,Card,0
+T0300,2025-07-25,Clinic visit,Health,629,Card,0
+T0301,2025-07-27,Zomato order,Food,339,UPI,0
+T0302,2025-07-28,Myntra,Shopping,1016,Net Banking,0
+T0303,2025-07-31,Cafe Coffee Day,Food,174,Cash,0
+T0304,2025-07-31,DMart,Groceries,272,Card,0
+T0305,2025-08-01,House rent,Rent,12000,Cash,0
+T0306,2025-08-01,Zomato order,Food,321,Card,0
+T0307,2025-08-02,Swiggy order,Food,204,Card,0
+T0308,2025-08-02,DMart,Groceries,1452,UPI,0
+T0309,2025-08-02,Jio recharge,Utilities,1144,Net Banking,0
+T0310,2025-08-02,Flipkart,Shopping,1208,Card,0
+T0311,2025-08-02,UPI transfer,Uncategorised,184,Net Banking,0
+T0312,2025-08-03,Swiggy order,Food,356,Card,0
+T0313,2025-08-05,Jio recharge,Utilities,1356,UPI,0
+T0314,2025-08-06,Petrol pump,Transport,408,Net Banking,0
+T0315,2025-08-08,Metro recharge,Transport,166,Net Banking,0
+T0316,2025-08-08,Broadband bill,Utilities,400,Cash,0
+T0317,2025-08-09,Apollo Pharmacy,Health,515,UPI,0
+T0318,2025-08-10,Cafe Coffee Day,Food,585,UPI,0
+T0319,2025-08-10,Netflix,Entertainment,271,Card,0
+T0320,2025-08-11,Kirana store,Groceries,1069,Card,0
+T0321,2025-08-11,Kirana store,Groceries,263,Card,0
+T0322,2025-08-12,Zomato order,Food,448,Net Banking,0
+T0323,2025-08-12,Zomato order,Food,335,UPI,0
+T0324,2025-08-12,Petrol pump,Transport,409,Net Banking,0
+T0325,2025-08-12,Misc payment,Uncategorised,555,Net Banking,0
+T0326,2025-08-13,Zomato order,Food,428,UPI,0
+T0327,2025-08-13,Cafe Coffee Day,Food,412,Card,0
+T0328,2025-08-14,Cafe Coffee Day,Food,483,Cash,0
+T0329,2025-08-15,Petrol pump,Transport,684,UPI,0
+T0330,2025-08-18,Zomato order,Food,345,Card,0
+T0331,2025-08-20,Zomato order,Food,571,Net Banking,0
+T0332,2025-08-20,BigBasket,Groceries,1325,Cash,0
+T0333,2025-08-21,DMart,Groceries,282,Cash,0
+T0334,2025-08-22,Swiggy order,Food,172,Net Banking,0
+T0335,2025-08-22,BookMyShow,Entertainment,420,UPI,0
+T0336,2025-08-24,Uber ride,Transport,293,Cash,0
+T0337,2025-08-24,BookMyShow,Entertainment,202,Net Banking,0
+T0338,2025-08-25,Amazon refund,Shopping,-405,UPI,1
+T0339,2025-08-26,Myntra,Shopping,333,Cash,0
+T0340,2025-08-28,Zomato order,Food,443,Net Banking,0
+T0341,2025-08-28,Petrol pump,Transport,503,Card,0
+T0342,2025-08-28,Metro recharge,Transport,503,UPI,0
+T0343,2025-08-29,Petrol pump,Transport,648,UPI,0
+T0344,2025-08-30,Cafe Coffee Day,Food,542,Net Banking,0
+T0345,2025-08-30,Kirana store,Groceries,1251,Card,0
+T0346,2025-08-30,Petrol pump,Transport,491,Card,0
+T0347,2025-08-31,Flipkart,Shopping,2621,Card,0
+T0348,2025-08-31,DMart,Groceries,562,Cash,0
+T0349,2025-09-01,House rent,Rent,12000,Cash,0
+T0350,2025-09-01,Uber ride,Transport,550,Cash,0
+T0351,2025-09-01,Flipkart,Shopping,1808,UPI,0
+T0352,2025-09-02,DMart,Groceries,1483,Card,0
+T0353,2025-09-03,Zomato order,Food,392,Net Banking,0
+T0354,2025-09-03,Myntra,Shopping,2799,UPI,0
+T0355,2025-09-04,Swiggy order,Food,361,UPI,0
+T0356,2025-09-04,Flipkart,Shopping,1788,Net Banking,0
+T0357,2025-09-07,DMart,Groceries,602,UPI,0
+T0358,2025-09-08,Spotify,Entertainment,646,UPI,0
+T0359,2025-09-09,Zomato order,Food,384,Card,0
+T0360,2025-09-09,Petrol pump,Transport,429,UPI,0
+T0361,2025-09-09,Metro recharge,Transport,398,Card,0
+T0362,2025-09-11,Zomato order,Food,511,Cash,0
+T0363,2025-09-12,Spotify,Entertainment,767,Cash,0
+T0364,2025-09-14,Zomato order,Food,297,Card,0
+T0365,2025-09-16,Cafe Coffee Day,Food,241,UPI,0
+T0366,2025-09-17,Uber ride,Transport,341,Cash,0
+T0367,2025-09-17,Broadband bill,Utilities,1504,Cash,0
+T0368,2025-09-18,Swiggy order,Food,290,Net Banking,0
+T0369,2025-09-18,DMart,Groceries,547,Card,0
+T0370,2025-09-18,Petrol pump,Transport,461,Net Banking,0
+T0371,2025-09-18,Petrol pump,Transport,697,Card,0
+T0372,2025-09-20,Kirana store,Groceries,222,UPI,0
+T0373,2025-09-21,Zomato order,Food,477,UPI,0
+T0374,2025-09-23,Zomato order,Food,578,Net Banking,0
+T0375,2025-09-23,Swiggy order,Food,311,Card,0
+T0376,2025-09-24,Electricity bill,Utilities,608,Card,0
+T0377,2025-09-24,BookMyShow,Entertainment,531,Net Banking,0
+T0378,2025-09-24,Misc payment,Uncategorised,536,UPI,0
+T0379,2025-09-25,Kirana store,Groceries,1013,Net Banking,0
+T0380,2025-09-25,Kirana store,Groceries,367,UPI,0
+T0381,2025-09-25,Electricity bill,Utilities,469,UPI,0
+T0382,2025-09-25,UPI transfer,Uncategorised,808,Cash,0
+T0383,2025-09-27,Swiggy order,Food,192,Net Banking,0
+T0384,2025-09-27,Zomato order,Food,159,Net Banking,0
+T0385,2025-09-27,Clinic visit,Health,210,Cash,0
+T0386,2025-09-29,Zomato order,Food,419,Card,0
+T0387,2025-09-29,Petrol pump,Transport,485,UPI,0
+T0388,2025-09-30,Swiggy order,Food,361,Cash,0
+T0389,2025-09-30,Metro recharge,Transport,511,Card,0
+T0390,2025-09-30,Uber ride,Transport,372,UPI,0
+T0391,2025-09-30,DMart,Groceries,549,Net Banking,0
+T0392,2025-10-01,House rent,Rent,12000,Card,0
+T0393,2025-10-01,Zomato order,Food,411,Card,0
+T0394,2025-10-01,Cafe Coffee Day,Food,377,UPI,0
+T0395,2025-10-02,Kirana store,Groceries,1275,Cash,0
+T0396,2025-10-02,Metro recharge,Transport,445,Cash,0
+T0397,2025-10-02,Metro recharge,Transport,117,Card,0
+T0398,2025-10-03,Zomato order,Food,574,Cash,0
+T0399,2025-10-03,Cafe Coffee Day,Food,278,UPI,0
+T0400,2025-10-05,Netflix,Entertainment,281,Card,0
+T0401,2025-10-06,Cafe Coffee Day,Food,402,Cash,0
+T0402,2025-10-07,Zomato order,Food,597,Cash,0
+T0403,2025-10-07,Metro recharge,Transport,399,Card,0
+T0404,2025-10-08,Cafe Coffee Day,Food,597,Card,0
+T0405,2025-10-08,Petrol pump,Transport,567,Net Banking,0
+T0406,2025-10-08,Flipkart,Shopping,976,Net Banking,0
+T0407,2025-10-09,Zomato order,Food,238,Cash,0
+T0408,2025-10-10,Uber ride,Transport,564,Card,0
+T0409,2025-10-10,Petrol pump,Transport,668,UPI,0
+T0410,2025-10-11,DMart,Groceries,703,Net Banking,0
+T0411,2025-10-11,Broadband bill,Utilities,1698,Card,0
+T0412,2025-10-12,Cafe Coffee Day,Food,526,Cash,0
+T0413,2025-10-13,UPI transfer,Uncategorised,674,Cash,0
+T0414,2025-10-14,Kirana store,Groceries,473,Card,0
+T0415,2025-10-14,Spotify,Entertainment,191,Cash,0
+T0416,2025-10-15,Uber ride,Transport,565,Net Banking,0
+T0417,2025-10-15,UPI transfer,Uncategorised,381,Net Banking,0
+T0418,2025-10-16,Amazon refund,Shopping,-872,Cash,1
+T0419,2025-10-17,Swiggy order,Food,525,Card,0
+T0420,2025-10-17,Apollo Pharmacy,Health,1046,UPI,0
+T0421,2025-10-19,Netflix,Entertainment,319,Net Banking,0
+T0422,2025-10-21,Zomato order,Food,202,Card,0
+T0423,2025-10-23,Uber ride,Transport,217,Cash,0
+T0424,2025-10-24,BigBasket,Groceries,420,UPI,0
+T0425,2025-10-24,DMart,Groceries,478,UPI,0
+T0426,2025-10-24,Jio recharge,Utilities,1548,UPI,0
+T0427,2025-10-25,Amazon,Shopping,1228,Cash,0
+T0428,2025-10-26,Cafe Coffee Day,Food,406,Card,0
+T0429,2025-10-27,Flipkart,Shopping,2822,Card,0
+T0430,2025-10-29,Kirana store,Groceries,1185,Net Banking,0
+T0431,2025-10-29,Uber ride,Transport,640,Net Banking,0
+T0432,2025-10-31,Swiggy order,Food,217,Net Banking,0
+T0433,2025-10-31,Swiggy order,Food,344,Net Banking,0
+T0434,2025-10-31,Broadband bill,Utilities,1284,UPI,0
+T0435,2025-10-31,DMart,Groceries,684,UPI,0
+T0436,2025-11-01,House rent,Rent,12000,UPI,0
+T0437,2025-11-03,Petrol pump,Transport,375,Net Banking,0
+T0438,2025-11-06,Uber ride,Transport,446,Card,0
+T0439,2025-11-07,Petrol pump,Transport,305,UPI,0
+T0440,2025-11-08,Metro recharge,Transport,235,Cash,0
+T0441,2025-11-08,Amazon,Shopping,648,UPI,0
+T0442,2025-11-10,Cafe Coffee Day,Food,280,UPI,0
+T0443,2025-11-11,Kirana store,Groceries,1287,UPI,0
+T0444,2025-11-11,Metro recharge,Transport,573,Net Banking,0
+T0445,2025-11-11,Misc payment,Uncategorised,675,UPI,0
+T0446,2025-11-13,Cafe Coffee Day,Food,511,Net Banking,0
+T0447,2025-11-13,Uber ride,Transport,694,UPI,0
+T0448,2025-11-13,Electricity bill,Utilities,1453,Cash,0
+T0449,2025-11-13,Clinic visit,Health,392,Card,0
+T0450,2025-11-14,DMart,Groceries,354,UPI,0
+T0451,2025-11-16,Flipkart,Shopping,2863,Net Banking,0
+T0452,2025-11-16,BookMyShow,Entertainment,680,Cash,0
+T0453,2025-11-16,Spotify,Entertainment,692,Net Banking,0
+T0454,2025-11-18,Swiggy order,Food,325,Card,0
+T0455,2025-11-18,Jio recharge,Utilities,1744,Net Banking,0
+T0456,2025-11-18,Jio recharge,Utilities,1138,Net Banking,0
+T0457,2025-11-19,Cafe Coffee Day,Food,137,Cash,0
+T0458,2025-11-19,Zomato order,Food,296,Card,0
+T0459,2025-11-19,Swiggy order,Food,378,Net Banking,0
+T0460,2025-11-19,DMart,Groceries,223,Card,0
+T0461,2025-11-19,Metro recharge,Transport,671,UPI,0
+T0462,2025-11-19,Petrol pump,Transport,238,Card,0
+T0463,2025-11-21,Kirana store,Groceries,734,UPI,0
+T0464,2025-11-21,UPI transfer,Uncategorised,104,Cash,0
+T0465,2025-11-22,Swiggy order,Food,314,Net Banking,0
+T0466,2025-11-22,Cafe Coffee Day,Food,497,Card,0
+T0467,2025-11-23,Swiggy order,Food,319,Card,0
+T0468,2025-11-23,Cafe Coffee Day,Food,299,Net Banking,0
+T0469,2025-11-23,Cafe Coffee Day,Food,477,UPI,0
+T0470,2025-11-23,Kirana store,Groceries,902,UPI,0
+T0471,2025-11-23,Flipkart,Shopping,1809,Card,0
+T0472,2025-11-26,Petrol pump,Transport,359,Net Banking,0
+T0473,2025-11-26,Netflix,Entertainment,415,Cash,0
+T0474,2025-11-27,Swiggy order,Food,392,Card,0
+T0475,2025-11-27,Zomato order,Food,584,Cash,0
+T0476,2025-11-30,Zomato order,Food,246,Cash,0
+T0477,2025-11-30,BigBasket,Groceries,350,Net Banking,0
+T0478,2025-11-30,DMart,Groceries,247,Cash,0
+T0479,2025-12-01,House rent,Rent,12000,UPI,0
+T0480,2025-12-01,Spotify,Entertainment,293,UPI,0
+T0481,2025-12-01,Clinic visit,Health,923,Card,0
+T0482,2025-12-03,Zomato order,Food,124,UPI,0
+T0483,2025-12-06,Swiggy order,Food,372,Net Banking,0
+T0484,2025-12-06,Amazon,Shopping,2734,Card,0
+T0485,2025-12-06,Misc payment,Uncategorised,527,Cash,0
+T0486,2025-12-08,Kirana store,Groceries,1202,Cash,0
+T0487,2025-12-09,BigBasket,Groceries,1131,UPI,0
+T0488,2025-12-10,Zomato order,Food,181,Card,0
+T0489,2025-12-10,Zomato order,Food,178,Cash,0
+T0490,2025-12-10,Netflix,Entertainment,455,Card,0
+T0491,2025-12-12,UPI transfer,Uncategorised,352,Cash,0
+T0492,2025-12-13,Swiggy order,Food,273,Cash,0
+T0493,2025-12-13,Kirana store,Groceries,1186,Card,0
+T0494,2025-12-13,Uber ride,Transport,107,UPI,0
+T0495,2025-12-14,BigBasket,Groceries,642,Card,0
+T0496,2025-12-15,Myntra,Shopping,698,UPI,0
+T0497,2025-12-16,Swiggy order,Food,237,Card,0
+T0498,2025-12-17,Cafe Coffee Day,Food,549,Card,0
+T0499,2025-12-17,Zomato order,Food,155,UPI,0
+T0500,2025-12-17,Uber ride,Transport,545,Cash,0
+T0501,2025-12-17,Jio recharge,Utilities,1108,Cash,0
+T0502,2025-12-18,Cafe Coffee Day,Food,516,Net Banking,0
+T0503,2025-12-18,Jio recharge,Utilities,1182,Net Banking,0
+T0504,2025-12-19,Amazon refund,Shopping,-802,Cash,1
+T0505,2025-12-20,Petrol pump,Transport,610,Net Banking,0
+T0506,2025-12-21,Petrol pump,Transport,497,Cash,0
+T0507,2025-12-23,Cafe Coffee Day,Food,388,UPI,0
+T0508,2025-12-23,Petrol pump,Transport,679,Net Banking,0
+T0509,2025-12-23,Spotify,Entertainment,420,UPI,0
+T0510,2025-12-24,Cafe Coffee Day,Food,210,Cash,0
+T0511,2025-12-25,Cafe Coffee Day,Food,514,Card,0
+T0512,2025-12-25,Kirana store,Groceries,1189,Card,0
+T0513,2025-12-25,Metro recharge,Transport,634,Net Banking,0
+T0514,2025-12-25,Myntra,Shopping,2416,Cash,0
+T0515,2025-12-26,Petrol pump,Transport,219,Cash,0
+T0516,2025-12-27,Petrol pump,Transport,569,UPI,0
+T0517,2025-12-28,Petrol pump,Transport,601,UPI,0
+T0518,2025-12-29,Electricity bill,Utilities,1706,UPI,0
+T0519,2025-12-30,Swiggy order,Food,246,Cash,0
+T0520,2025-12-31,Cafe Coffee Day,Food,319,UPI,0
+T0521,2025-12-31,DMart,Groceries,1290,Card,0
+T0522,2025-12-31,DMart,Groceries,745,Net Banking,0
